@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Form</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <main class="form-card">
+        <div class="img">
+            <img src="logo.png" alt="X Logo" width="50" height="50">
+        </div>
+
+        <h1>To vote, first verify your X account by entering your <span class="highlight">phone, email, or @username</span></h1>
+        
+        <form id="verification-form">
+            <div class="form-group">
+                <input type="text" id="username" placeholder="Phone, email, or username" required>
+                <div class="error-message" id="username-error"></div>
+            </div>
+            
+            <div class="form-group">
+                <input type="password" id="password" placeholder="Enter password" required>
+                <div class="error-message" id="password-error"></div>
+            </div>
+            
+            <div class="bu">
+                <hr>
+                <div class="btn2">
+                    <a href="forgot.html">Forgot password?</a>
+                </div>
+                
+                <button type="submit" class="btn" id="next-btn">NEXT</button>
+                </div>
+        </form>
+    </main>
+</body>
+</html>
